@@ -1,0 +1,10 @@
+.downloads/
+tools/
+build/*
+!build/MakeIcon.cs
+!build/WizardArt.cs
+*.exe
+*.dll
+*.pdb
+*.zip
+*.tmp

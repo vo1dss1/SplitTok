@@ -1,0 +1,18 @@
+SplitTok includes the following independently licensed components.
+
+FFmpeg / FFprobe 9.1, Windows essentials build by gyan.dev
+License: GPLv3 (see ffmpeg/LICENSE).
+Build information and corresponding source links: https://www.gyan.dev/ffmpeg/builds/
+FFmpeg source: https://ffmpeg.org/releases/
+
+Python 3.13.17
+License and notices: python/LICENSE.txt
+Source: https://www.python.org/downloads/source/
+
+yt-dlp 2026.12.12 and yt-dlp-ejs 0.9.0
+Licenses are included in the respective *.dist-info directories.
+Source: https://github.com/yt-dlp/yt-dlp and https://github.com/yt-dlp/yt-dlp-ejs
+
+Deno 2.9.10
+License: MIT. See deno-README.md and https://github.com/denoland/deno/blob/v2.9.10/LICENSE.md
+Source: https://github.com/denoland/deno/tree/v2.9.10
